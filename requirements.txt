@@ -1,0 +1,21 @@
+gradio>=3.59.2
+numpy
+
+# Quan trọng: Bỏ giới hạn phiên bản để HF tự cài bản mới nhất (có chứa keras.src)
+tensorflow
+keras
+
+# Các thư viện hỗ trợ
+torch
+transformers
+sentencepiece
+rouge-score
+matplotlib
+seaborn
+scikit-learn
+pandas
+nltk
+networkx
+Pillow
+py-vncorenlp
+h5py
